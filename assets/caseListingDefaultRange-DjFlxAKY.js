@@ -1,0 +1,1 @@
+const s=(t=new Date)=>{const a=e=>`${String(e.getMonth()+1).padStart(2,"0")}-${String(e.getDate()).padStart(2,"0")}-${e.getFullYear()}`,n=new Date(t.getFullYear(),t.getMonth()-6,1);n.setHours(0,0,0,0);const r=new Date(t.getFullYear(),t.getMonth()+6+1,0);return r.setHours(23,59,59,999),{startDate:a(n),endDate:a(r)}};export{s as g};

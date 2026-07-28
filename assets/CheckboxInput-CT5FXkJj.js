@@ -1,0 +1,1 @@
+import{j as e}from"./index-s97e_mo9.js";const r=({name:s,termsChecked:t,handleChange:c})=>e.jsx("div",{className:"flex items-start",children:e.jsx("div",{className:"flex items-center h-5",children:e.jsx("input",{name:s,type:"checkbox",className:"form-check-input",checked:t,onChange:c})})});export{r as C};

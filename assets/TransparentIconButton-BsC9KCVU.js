@@ -1,0 +1,1 @@
+import{j as t}from"./index-s97e_mo9.js";import{F as m}from"./index-DhqYyaZn.js";const p=({button_name:n,className:o,handleClick:r,data:s,icon:a})=>t.jsxs("button",{className:`btn bg-gradient-dark ${o}`,onClick:e=>r(e,s),children:[t.jsx(m,{icon:a})," ",n]});export{p as T};

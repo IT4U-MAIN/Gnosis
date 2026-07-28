@@ -1,0 +1,1 @@
+const e=["Sl No","Procedure Name","Procedure Abbr","Owner","Status","View Associated Items","Actions"],r=["Sl No","Procedure Name","Procedure Abbr","Quick Add","View Products","Edit Products"];export{r as a,e as p};

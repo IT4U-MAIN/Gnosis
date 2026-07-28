@@ -1,0 +1,1 @@
+import{j as s}from"./index-s97e_mo9.js";const c=({className:t,button_name:a,handleClick:n,data:r,isLoading:e=!1,isDisable:l=!1})=>s.jsx("button",{className:`btn bg-danger text-white ${t}`,onClick:o=>n(o,r),disabled:e||l,children:e?s.jsx("span",{className:"loader"}):a});export{c as S};

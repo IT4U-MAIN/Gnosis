@@ -1,0 +1,1 @@
+import{j as t}from"./index-s97e_mo9.js";import{F as n,i as e}from"./index-DhqYyaZn.js";const i=({buttonText:s,onClick:o})=>t.jsx("div",{className:"row",children:t.jsx("div",{className:"col-md-12",children:t.jsxs("button",{className:"text-sm btn btn-link text-info float-end",type:"button",onClick:o,children:[t.jsx(n,{icon:e})," ",s]})})});export{i as A};

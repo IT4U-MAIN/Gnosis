@@ -1,0 +1,1 @@
+const e=["Sl. No.","Name","Description","Action"],a=["Sl. No.","Product Sub Type Name","Action"],o=["Sl. No.","Education Name","Action"],c=["Sl. No.","Specialties Name","Action"];export{o as e,e as m,a as p,c as s};

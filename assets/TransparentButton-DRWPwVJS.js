@@ -1,0 +1,1 @@
+import{j as s}from"./index-s97e_mo9.js";const i=({button_name:t,handleClick:n,data:r,className:e})=>s.jsx("button",{type:"button",className:`btn bg-gradient-dark me-3 ${e}`,onClick:o=>n(o,r),children:t});export{i as T};
